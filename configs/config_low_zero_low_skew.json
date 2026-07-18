@@ -1,0 +1,13 @@
+{
+  "OUTPUT_BASE_DIR": "sim_results/low_zero_low_skew",
+  "RUN_FOLDER_PREFIX": "low_zero_low_skew",
+  "SEED": 105,
+  "ZERO_FRACTION": 0.05,
+  "IMPROVE_FRACTION": 0.475,
+  "MODERATE_FRACTION": 0.475,
+  "EXTREME_FRACTION": 0.00,
+  "NEG_SHAPE": 25.0,
+  "NEG_SCALE": 0.4,
+  "POS_SHAPE": 25.0,
+  "POS_SCALE": 0.4
+}

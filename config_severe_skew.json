@@ -1,0 +1,13 @@
+{
+  "OUTPUT_BASE_DIR": "sim_results/severe_skew",
+  "RUN_FOLDER_PREFIX": "severe_skew",
+  "SEED": 102,
+  "ZERO_FRACTION": 0.40,
+  "IMPROVE_FRACTION": 0.05,
+  "MODERATE_FRACTION": 0.45,
+  "EXTREME_FRACTION": 0.10,
+  "POS_SHAPE": 1.2,
+  "POS_SCALE": 12.0,
+  "EXTREME_LOW_PP": 50,
+  "EXTREME_HIGH_PP": 85
+}

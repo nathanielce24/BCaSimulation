@@ -1,0 +1,13 @@
+{
+  "OUTPUT_BASE_DIR": "sim_results/ultra_extreme",
+  "RUN_FOLDER_PREFIX": "ultra_extreme",
+  "SEED": 103,
+  "ZERO_FRACTION": 0.50,
+  "IMPROVE_FRACTION": 0.03,
+  "MODERATE_FRACTION": 0.32,
+  "EXTREME_FRACTION": 0.15,
+  "POS_SHAPE": 1.0,
+  "POS_SCALE": 15.0,
+  "EXTREME_LOW_PP": 60,
+  "EXTREME_HIGH_PP": 95
+}

@@ -1,0 +1,49 @@
+BCa Simulation Run Report
+======================================================================
+Timestamp: 2026-07-18T16:13:02
+
+Configuration
+----------------------------------------------------------------------
+N_POP=500
+N_TRIALS=20
+N_SAMPLE=28
+N_BOOT=20000
+N_STUDIES=5000
+ALPHA=0.05
+SEED=102
+OUTPUT_BASE_DIR=sim_results/severe_skew
+RUN_FOLDER_PREFIX=severe_skew
+EASY_FRACTION=0.75
+EASY_BETA=[18, 2]
+HARD_BETA=[1.3, 6]
+ZERO_FRACTION=0.4
+IMPROVE_FRACTION=0.05
+MODERATE_FRACTION=0.45
+EXTREME_FRACTION=0.1
+NEG_SHAPE=2.0
+NEG_SCALE=5.0
+POS_SHAPE=1.2
+POS_SCALE=12.0
+EXTREME_LOW_PP=50
+EXTREME_HIGH_PP=85
+
+Population Summary
+----------------------------------------------------------------------
+Baseline mean=0.7096
+Baseline median=0.8693
+True mean degradation=0.1198 (11.98 pp)
+Zero degradation share=0.3860
+Degradation mean=11.98 pp
+Degradation median=3.19 pp
+Degradation std=20.05 pp
+Degradation skew=1.989
+Degradation kurtosis=3.284
+
+Coverage Results
+----------------------------------------------------------------------
+BCa coverage=95.88% (+/- 0.55 pp)
+BCa mean width=18.19 pp
+Naive-t coverage=93.92% (+/- 0.66 pp)
+Naive-t mean width=17.15 pp
+Pooled coverage=80.56% (+/- 1.10 pp)
+Pooled mean width=10.97 pp

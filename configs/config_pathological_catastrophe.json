@@ -1,0 +1,15 @@
+{
+  "OUTPUT_BASE_DIR": "sim_results/pathological_catastrophe",
+  "RUN_FOLDER_PREFIX": "pathological_catastrophe",
+  "SEED": 107,
+  "ZERO_FRACTION": 0.55,
+  "IMPROVE_FRACTION": 0.01,
+  "MODERATE_FRACTION": 0.14,
+  "EXTREME_FRACTION": 0.30,
+  "NEG_SHAPE": 1.0,
+  "NEG_SCALE": 2.0,
+  "POS_SHAPE": 0.7,
+  "POS_SCALE": 18.0,
+  "EXTREME_LOW_PP": 80,
+  "EXTREME_HIGH_PP": 100
+}

@@ -1,0 +1,13 @@
+{
+  "OUTPUT_BASE_DIR": "sim_results/right_skew_no_black_swans",
+  "RUN_FOLDER_PREFIX": "right_skew_no_black_swans",
+  "SEED": 106,
+  "ZERO_FRACTION": 0.25,
+  "IMPROVE_FRACTION": 0.10,
+  "MODERATE_FRACTION": 0.65,
+  "EXTREME_FRACTION": 0.00,
+  "NEG_SHAPE": 10.0,
+  "NEG_SCALE": 0.5,
+  "POS_SHAPE": 3.0,
+  "POS_SCALE": 4.0
+}
